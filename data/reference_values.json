@@ -1,0 +1,17 @@
+{
+  "_comment": "scopus_as_retrieved: values read from the Scopus results page and the export log (11 Nov 2026). expected_outputs: values the scripts must reproduce.",
+  "scopus_query": "TITLE-ABS-KEY((\"Generative AI\" OR \"Generative Artificial Intelligence\" OR \"Large Language Model*\" OR ChatGPT) AND (\"Higher Education\" OR \"University Students\" OR \"University Teaching\") AND (Learning OR Teaching OR Assessment OR \"Academic Integrity\" OR \"Critical Thinking\")) AND PUBYEAR > 2020 AND PUBYEAR < 2026 AND (DOCTYPE(ar) OR DOCTYPE(cp) OR DOCTYPE(ch)) AND LANGUAGE(english)",
+  "search_date": "2026-11-11",
+  "scopus_as_retrieved": {
+    "documents_found": 1586,
+    "by_year": {"2023": 113, "2024": 469, "2025": 1004},
+    "by_type": {"Article": 918, "Conference paper": 553, "Book chapter": 115},
+    "omitted_by_cap": 86
+  },
+  "expected_outputs": {
+    "dataset1_file": 1500, "duplicates_removed": 2, "dataset1_cleaned": 1498, "dataset2_candidates": 50,
+    "TP": 1498, "NCA": 4549, "TC": 49863, "h": 102, "g": 190, "i10": 634, "i100": 110, "i200": 40,
+    "n_countries": 114, "n_keywords_raw": 2923, "multi_country": 376,
+    "bradford_zone1_sources": 32, "bradford_zone1_docs": 504, "coword_nodes": 101, "coword_links": 632, "coword_communities": 7
+  }
+}

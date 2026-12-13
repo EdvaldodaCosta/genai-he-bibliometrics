@@ -1,0 +1,108 @@
+{
+ "bradford": {
+  "1": [
+   32,
+   504
+  ],
+  "2": [
+   150,
+   494
+  ],
+  "3": [
+   461,
+   500
+  ]
+ },
+ "sources_single_doc": 422,
+ "n_sources": 643,
+ "zone1_types": {
+  "Article": 18,
+  "Conference paper": 11,
+  "Book chapter": 3
+ },
+ "zone1_citation_share": 57.5,
+ "zone1_journals": [
+  18,
+  302,
+  27566
+ ],
+ "lotka": {
+  "beta": 3.9,
+  "r2": 0.969,
+  "docs_per_author": {
+   "1": 4097,
+   "2": 339,
+   "3": 89,
+   "4": 11,
+   "5": 7,
+   "6": 2,
+   "7": 1,
+   "8": 2,
+   "10": 1
+  }
+ },
+ "coauthor_network": {
+  "authors": 4384,
+  "links": 13383,
+  "components": 1034,
+  "largest": 94,
+  "density": 0.00139
+ },
+ "prolific_authors": {
+  "n": 113,
+  "connected": 85,
+  "links": 109,
+  "groups": 28,
+  "groups_3plus": 14,
+  "largest": 9
+ },
+ "top_country_pairs": [
+  [
+   "China",
+   "Hong Kong",
+   12
+  ],
+  [
+   "China",
+   "United Kingdom",
+   11
+  ],
+  [
+   "China",
+   "United States",
+   10
+  ],
+  [
+   "United Kingdom",
+   "United States",
+   10
+  ],
+  [
+   "Mexico",
+   "Spain",
+   9
+  ],
+  [
+   "Indonesia",
+   "Malaysia",
+   8
+  ],
+  [
+   "Australia",
+   "United Kingdom",
+   8
+  ],
+  [
+   "Saudi Arabia",
+   "United Kingdom",
+   7
+  ]
+ ],
+ "n_countries": 114,
+ "n_keywords_thesaurus": 2850,
+ "coword_network": {
+  "nodes": 101,
+  "links": 632,
+  "communities": 7
+ }
+}

@@ -1,0 +1,51 @@
+---
+title: "Methodology"
+---
+
+```{python}
+import sys; sys.path.insert(0, "scripts")
+from site_helpers import show
+```
+
+## Search
+
+Database: **Scopus**, searched on **11 November 2026**. Three concepts, `OR` inside a concept and `AND` between concepts (broader terms from the ACM CCS; generative AI has no CCS entry, so concept A uses free terms).
+
+| Concept | Terms |
+|---|---|
+| A. Generative AI | "Generative AI", "Generative Artificial Intelligence", "Large Language Model*", ChatGPT |
+| B. Higher education | "Higher Education", "University Students", "University Teaching" |
+| C. Application | Learning, Teaching, Assessment, "Academic Integrity", "Critical Thinking" |
+
+```
+TITLE-ABS-KEY(("Generative AI" OR "Generative Artificial Intelligence" OR "Large Language Model*" OR ChatGPT)
+ AND ("Higher Education" OR "University Students" OR "University Teaching")
+ AND (Learning OR Teaching OR Assessment OR "Academic Integrity" OR "Critical Thinking"))
+AND PUBYEAR > 2020 AND PUBYEAR < 2026
+AND (DOCTYPE(ar) OR DOCTYPE(cp) OR DOCTYPE(ch)) AND LANGUAGE(english)
+```
+
+**Reference values** (as retrieved): 1,586 documents; 113 (2023), 469 (2024), 1,004 (2025); 918 articles, 553 conference papers, 115 book chapters.
+
+## Corpus
+
+1. The records were ranked by an automated relevance score and the 86 lowest were omitted, to respect the limit of 1,500 (documented in `documentation/01_search.md`, not reproduced by the scripts).
+2. Two duplicates (same title) were removed: **1,498 documents**.
+3. Authors are identified by Scopus ID, keywords are merged with a small thesaurus, and countries and institutions are parsed from the affiliations.
+
+## Indicators
+
+Metrics follow the definitions of bibliometrix and are computed in Python: publications, citations, h/g/i-indexes, collaboration index and coefficient; Bradford and Lotka laws; single-country and multi-country publications; keyword frequency and trend; co-word network, thematic map and thematic evolution.
+
+```{python}
+#| output: asis
+show("thematic_map.csv", "Themes found in the keyword network.", cols=["theme", "keywords", "centrality", "density", "quadrant"])
+```
+
+Each step is described in the `documentation/` folder of the repository.
+
+## Limits
+
+* The corpus is a **relevance-ranked sample** (1,500 of 1,586 records), selected lexically, without human screening.
+* The export has **no cited references**: co-citation analysis was not possible.
+* Institutions and keywords are cleaned automatically and are approximate.

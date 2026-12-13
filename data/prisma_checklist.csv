@@ -1,0 +1,19 @@
+item,topic,status,where_reported
+1,Title identifies the report type,partly,"Title says bibliometric analysis (not a systematic review)"
+3,Rationale,yes,index.qmd and paper Introduction
+4,Objectives / research questions,yes,index.qmd (RQ1-RQ5)
+5,Eligibility criteria,yes,methodology.qmd (years 2021-2025; article/conference paper/book chapter; English)
+6,Information sources and date,yes,methodology.qmd (Scopus; 11 Nov 2026)
+7,Search strategy (full query),yes,methodology.qmd and data/reference_values.json
+8,Selection process,partly,"Automated relevance ranking only; no human screening (limitation)"
+9,Data collection process,yes,documentation/01_search.md (CSV export)
+10,Data items,yes,methodology.qmd (fields used)
+11,Study risk of bias assessment,not applicable,"Bibliometric mapping does not assess study quality"
+13,Synthesis methods,yes,methodology.qmd and documentation/03_mapping.md
+16,Study selection (flow diagram),yes,prisma.qmd (results/figures/prisma_flow.png)
+17,Study characteristics,yes,results.qmd
+20,Results of syntheses,yes,results.qmd
+23,Discussion and limitations,yes,results.qmd (Limitations)
+24,Registration and protocol,no,"No protocol registered"
+25,Support / funding,no,"No funding received"
+27,Availability of data and code,yes,"Repository; raw Scopus data may have licence limits (see README)"

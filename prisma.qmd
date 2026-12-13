@@ -1,0 +1,19 @@
+---
+title: "PRISMA"
+---
+
+```{python}
+import sys; sys.path.insert(0, "scripts")
+from site_helpers import show, D
+```
+
+This is a bibliometric mapping, not a systematic review, so PRISMA 2020 is used as an adapted reporting aid.
+
+![Flow of records. The selection is lexical; no title or abstract was screened by hand.](results/figures/prisma_flow.png){#fig-prisma width=75%}
+
+## Checklist (items that apply)
+
+```{python}
+#| output: asis
+show("prisma_checklist.csv", "PRISMA 2020 items and where each is reported.", base=D)
+```

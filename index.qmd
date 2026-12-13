@@ -1,0 +1,43 @@
+---
+title: "Mapping the literature on generative AI in higher education"
+subtitle: "A reproducible bibliometric analysis of 1,498 Scopus documents"
+author: "Edvaldo da Costa Carlos"
+date: "2026-12-01"
+---
+
+```{python}
+import sys; sys.path.insert(0, "scripts")
+from site_helpers import show, key_numbers
+```
+
+## Why this project
+
+Generative AI tools such as ChatGPT reached universities in late 2022, and the research on them grew from 105 documents in 2023 to 957 in 2025. The literature is spread over hundreds of sources and has no shared structure yet. This site maps the field with bibliometric methods, to decide **which sources, authors and topics matter** before a deeper study of what this literature actually measures (opinions or learning outcomes).
+
+## Research questions
+
+1. **RQ1.** How fast is the literature growing, and by which document types?
+2. **RQ2.** Which sources concentrate the documents and the impact?
+3. **RQ3.** Which authors, institutions and countries produce it, and how do they collaborate?
+4. **RQ4.** Which topics define the field, and how do they change from 2023 to 2025?
+5. **RQ5.** Which documents are the most influential?
+
+## Main findings
+
+```{python}
+#| output: asis
+key_numbers()
+```
+
+* **Growth.** The output is 9 times larger in 2025 than in 2023.
+* **Concentration.** 32 sources publish one third of the documents; 66% of the 643 sources have a single document.
+* **People.** 90% of the authors appear once; the largest co-authorship group has 94 authors.
+* **Places.** Authors come from 114 countries; the United States, China and the United Kingdom lead in volume, the United Kingdom and Australia in citations per document.
+* **Topics.** *Academic integrity* is the only motor theme; from 2023 to 2025 the keyword *ChatGPT* falls from 58% to 26% of the documents while *AI literacy* and *critical thinking* appear.
+
+## Where to go next
+
+* [Methodology](methodology.qmd): query, database, cleaning and indicators.
+* [PRISMA](prisma.qmd): flow diagram and checklist.
+* [Results](results.qmd): all figures and their interpretation.
+* [Reproducibility](reproducibility.qmd): how to rerun everything and what to expect.

@@ -1,0 +1,57 @@
+---
+title: "Reproducibility"
+---
+
+```{python}
+import sys, json; sys.path.insert(0, "scripts")
+from pathlib import Path
+import pandas as pd
+ref = json.loads(Path("data/reference_values.json").read_text())
+```
+
+## Run everything
+
+```bash
+python -m venv .venv && source .venv/bin/activate     # or: conda env create -f environment.yml
+pip install -r requirements.txt
+bash run_all.sh                                        # scripts + reference check
+quarto render                                          # builds the website in docs/
+```
+
+Tested with Python 3.12.3 (pandas 3.0.6, numpy 2.5.4, matplotlib 3.11.2, networkx 3.7).
+
+| Script | What it does | Documentation |
+|---|---|---|
+| `scripts/01_clean.py` | removes duplicate titles, writes the cleaned dataset | `documentation/02_cleaning.md` |
+| `scripts/02_metrics.py` | volume, citations, indexes, countries, keywords | `documentation/03_metrics.md` |
+| `scripts/03_mapping.py` | Bradford, Lotka, networks, thematic map | `documentation/04_mapping.md` |
+| `scripts/04_prisma.py` | PRISMA flow diagram | `documentation/05_prisma.md` |
+| `tests/check_reference_values.py` | compares the outputs with the reference values | this page |
+
+## Reference values
+
+The query was run in Scopus; the values below are those retrieved on 11 November 2026 (`data/reference_values.json`).
+
+```{python}
+#| output: asis
+s = ref["scopus_as_retrieved"]
+rows = [("Documents found", s["documents_found"]), ("2023 / 2024 / 2025", " / ".join(str(v) for v in s["by_year"].values())),
+        ("Article / conference paper / book chapter", " / ".join(str(v) for v in s["by_type"].values())), ("Omitted by the 1,500 limit", s["omitted_by_cap"])]
+print(pd.DataFrame(rows, columns=["Item", "Scopus value"]).to_markdown(index=False))
+print("\n: Values as retrieved from Scopus.\n")
+```
+
+```{python}
+#| output: asis
+e = ref["expected_outputs"]
+print(pd.DataFrame(list(e.items()), columns=["Output", "Expected value"]).to_markdown(index=False))
+print("\n: Values that `tests/check_reference_values.py` requires the scripts to reproduce (20 of 20 reproduced on the last run).\n")
+```
+
+## Data and licence
+
+The code is MIT-licensed. The raw data are bibliographic records exported from Scopus (Elsevier); redistribution may be limited by the Scopus terms of use. Check them before making the repository public, or keep `data/raw/` out of the public repository (then only the scripts and the reference values are shared).
+
+## What cannot be reproduced
+
+The ranking from 1,586 to 1,500 records was done before this repository and is documented, not scripted. The raw 1,586-record export is not included.

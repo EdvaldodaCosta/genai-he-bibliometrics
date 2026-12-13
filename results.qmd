@@ -1,0 +1,83 @@
+---
+title: "Results"
+---
+
+```{python}
+import sys; sys.path.insert(0, "scripts")
+from site_helpers import show
+```
+
+## Production (RQ1)
+
+![Documents per year and type.](results/figures/annual_by_type.png){width=60%}
+
+Output grows from 105 documents (2023) to 436 (2024) and 957 (2025). Articles are 59% of the corpus, conference papers 34% and book chapters 7%. Articles receive 93% of the citations.
+
+```{python}
+#| output: asis
+show("by_year.csv", "Citations by publication year (older records had more time to be cited).")
+show("by_type.csv", "Citations by document type.")
+```
+
+![Citations per record: strongly skewed (mean 33.3, median 7).](results/figures/citation_histogram.png){width=60%}
+
+## Sources (RQ2)
+
+![Most productive sources.](results/figures/sources_top12.png){width=70%}
+
+![Bradford's law: a core of 32 sources holds one third of the documents.](results/figures/bradford.png){width=60%}
+
+```{python}
+#| output: asis
+show("sources_all.csv", "The 12 most productive sources (docs = documents, h = local h-index, zone = Bradford zone).", cols=["Source title", "docs", "tc", "h", "avg_cit", "type", "zone"], n=12)
+```
+
+The core zone has 18 journals, 11 conference series and 3 book series and holds 57.5% of all citations. Conference series have few citations per document, so the journals of the core zone are the primary reading set.
+
+## Authors, countries and institutions (RQ3)
+
+![Lotka's law: 90% of the authors have one document (beta = 3.9).](results/figures/lotka.png){width=55%}
+
+```{python}
+#| output: asis
+show("authors_top20.csv", "Most productive authors (local h-index).", n=10)
+```
+
+![Groups of at least three co-authors among authors with 3 or more documents.](results/figures/authors_network.png){width=55%}
+
+![Documents per country, single-country (SCP) and multi-country (MCP).](results/figures/countries_scp_mcp.png){width=60%}
+
+![Collaboration between the 14 most productive countries.](results/figures/countries_network.png){width=55%}
+
+![Mean citations per document, countries with at least 30 documents.](results/figures/countries_avg_citations.png){width=60%}
+
+```{python}
+#| output: asis
+show("institutions_top12.csv", "Most productive institutions (names extracted automatically).", n=10)
+```
+
+## Keywords and topics (RQ4)
+
+![Most frequent author keywords (query terms removed).](results/figures/keywords_top15.png){width=60%}
+
+![Share of documents with each keyword in 2023 and 2025.](results/figures/keyword_trend.png){width=60%}
+
+![Co-occurrence network of the 32 most frequent keywords; colours are communities.](results/figures/coword_network.png){width=90%}
+
+![Thematic map: *academic integrity* is the only motor theme.](results/figures/thematic_map.png){width=60%}
+
+```{python}
+#| output: asis
+show("thematic_evolution.csv", "Main keyword communities in each year.")
+```
+
+## Influential documents (RQ5)
+
+```{python}
+#| output: asis
+show("top10_cited.csv", "The ten most cited documents.")
+```
+
+## Limitations
+
+Relevance-ranked sample; lexical selection; no cited references; automated cleaning of institutions and keywords; recent documents have had little time to be cited.

@@ -1,0 +1,9 @@
+# Tested with Python 3.12.3. Pinned to the versions used to produce the results.
+pandas==3.0.6
+numpy==2.5.4
+matplotlib==3.11.2
+networkx==3.7
+tabulate>=0.9
+# needed only to render the Quarto website (python engine)
+jupyter
+pyyaml
