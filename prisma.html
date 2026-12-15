@@ -114,10 +114,14 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link" href="./reproducibility.html"> 
 <span class="menu-text">Reproducibility</span></a>
   </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./references.html"> 
+<span class="menu-text">References</span></a>
+  </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item compact">
-    <a class="nav-link" href="https://github.com/YOUR-USER/genai-he-bibliometrics"> <i class="bi bi-github" role="img">
+    <a class="nav-link" href="https://github.com/EdvaldodaCosta/genai-he-bibliometrics"> <i class="bi bi-github" role="img">
 </i> 
 <span class="menu-text"></span></a>
   </li>  
@@ -164,7 +168,7 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>This is a bibliometric mapping, not a systematic review, so PRISMA 2020 is used as an adapted reporting aid.</p>
+<p>This is a bibliometric mapping, not a systematic review, so PRISMA 2020 (Page et al., 2021) is used as an adapted reporting aid. See <a href="./references.html">References</a>.</p>
 <div id="fig-prisma" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-prisma-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -382,7 +386,7 @@ Figure&nbsp;1: Flow of records. The selection is lexical; no title or abstract w
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/EdvaldodaCosta\.github\.io\/genai-he-bibliometrics\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

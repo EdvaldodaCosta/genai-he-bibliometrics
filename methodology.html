@@ -114,10 +114,14 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link" href="./reproducibility.html"> 
 <span class="menu-text">Reproducibility</span></a>
   </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./references.html"> 
+<span class="menu-text">References</span></a>
+  </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item compact">
-    <a class="nav-link" href="https://github.com/YOUR-USER/genai-he-bibliometrics"> <i class="bi bi-github" role="img">
+    <a class="nav-link" href="https://github.com/EdvaldodaCosta/genai-he-bibliometrics"> <i class="bi bi-github" role="img">
 </i> 
 <span class="menu-text"></span></a>
   </li>  
@@ -169,7 +173,7 @@ ul.task-list li input[type="checkbox"] {
 
 <section id="search" class="level2">
 <h2 class="anchored" data-anchor-id="search">Search</h2>
-<p>Database: <strong>Scopus</strong>, searched on <strong>11 November 2026</strong>. Three concepts, <code>OR</code> inside a concept and <code>AND</code> between concepts (broader terms from the ACM CCS; generative AI has no CCS entry, so concept A uses free terms).</p>
+<p>Database: <strong>Scopus</strong> (a curated source widely used in quantitative science studies; Baas et al., 2020), searched on <strong>11 November 2026</strong>. Three concepts, <code>OR</code> inside a concept and <code>AND</code> between concepts (broader terms from the ACM CCS, ACM 2012; generative AI has no CCS entry, so concept A uses free terms).</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 50%">
@@ -213,7 +217,7 @@ AND (DOCTYPE(ar) OR DOCTYPE(cp) OR DOCTYPE(ch)) AND LANGUAGE(english)</code></pr
 </section>
 <section id="indicators" class="level2">
 <h2 class="anchored" data-anchor-id="indicators">Indicators</h2>
-<p>Metrics follow the definitions of bibliometrix and are computed in Python: publications, citations, h/g/i-indexes, collaboration index and coefficient; Bradford and Lotka laws; single-country and multi-country publications; keyword frequency and trend; co-word network, thematic map and thematic evolution.</p>
+<p>Metrics follow the definitions of bibliometrix (Aria and Cuccurullo, 2017) and the guidelines for bibliometric analysis (Donthu et al., 2021), and are computed in Python (pandas, networkx, matplotlib): publications, citations, h-index (Hirsch, 2005), g-index (Egghe, 2006), collaboration index and coefficient (Ajiferuke et al., 1988); Bradford’s (1934) and Lotka’s (1926) laws; single-country and multi-country publications; keyword frequency and trend; co-word network (Callon et al., 1991), thematic map and thematic evolution (Cobo et al., 2011), with Louvain communities (Blondel et al., 2008). Full references: <a href="./references.html">References</a>.</p>
 <table class="caption-top table">
 <caption>Themes found in the keyword network.</caption>
 <colgroup>
@@ -371,7 +375,7 @@ AND (DOCTYPE(ar) OR DOCTYPE(cp) OR DOCTYPE(ch)) AND LANGUAGE(english)</code></pr
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/EdvaldodaCosta\.github\.io\/genai-he-bibliometrics\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
