@@ -18,7 +18,9 @@ bash run_all.sh                                        # scripts + reference che
 quarto render                                          # builds the website in docs/
 ```
 
-Tested with Python 3.12.3 (pandas 3.0.6, numpy 2.5.4, matplotlib 3.11.2, networkx 3.7).
+Scripts executed with Python 3.12.3 (pandas 3.0.6, numpy 2.5.4, matplotlib 3.11.2, networkx 3.7).
+
+Environments are defined for **venv** (`requirements.txt`), **conda** (`environment.yml`) and **pyenv** (`.python-version`). Check an environment with `python tests/check_environment.py`; the test record is in `documentation/00_environment.md`.
 
 | Script | What it does | Documentation |
 |---|---|---|

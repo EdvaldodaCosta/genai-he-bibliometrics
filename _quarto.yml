@@ -7,6 +7,7 @@ project:
     - prisma.qmd
     - results.qmd
     - reproducibility.qmd
+    - references.qmd
 website:
   title: "GenAI in Higher Education: a bibliometric map"
   navbar:
@@ -16,8 +17,9 @@ website:
       - {href: prisma.qmd, text: PRISMA}
       - {href: results.qmd, text: Results}
       - {href: reproducibility.qmd, text: Reproducibility}
+      - {href: references.qmd, text: References}
     right:
-      - {icon: github, href: "https://github.com/YOUR-USER/genai-he-bibliometrics"}
+      - {icon: github, href: "https://github.com/EdvaldodaCosta/genai-he-bibliometrics"}
   page-footer: "Edvaldo da Costa Carlos, West University of Timisoara, 2026"
 format:
   html:

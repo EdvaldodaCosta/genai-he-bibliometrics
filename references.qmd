@@ -1,0 +1,35 @@
+---
+title: "References"
+---
+
+References cited on this site and in the papers of the project (alphabetical order).
+
+1. ACM, "The 2012 ACM Computing Classification System," 2012. [Online]. Available: <https://dl.acm.org/ccs>
+2. I. Ajiferuke, Q. Burrell, and J. Tague, "Collaborative coefficient: A single measure of the degree of collaboration in research," *Scientometrics*, vol. 14, no. 5--6, pp. 421--433, 1988, [doi:10.1007/BF02017100](https://doi.org/10.1007/BF02017100)
+3. A. N. Ansari, S. Ahmad, and S. M. Bhutta, "Mapping the global evidence around the use of ChatGPT in higher education: A systematic scoping review," *Educ. Inf. Technol.*, vol. 29, no. 9, pp. 11281--11321, 2024, [doi:10.1007/s10639-023-12223-4](https://doi.org/10.1007/s10639-023-12223-4)
+4. M. Aria and C. Cuccurullo, "bibliometrix: An R-tool for comprehensive science mapping analysis," *J. Informetrics*, vol. 11, no. 4, pp. 959--975, 2017, [doi:10.1016/j.joi.2017.08.007](https://doi.org/10.1016/j.joi.2017.08.007)
+5. J. Baas, M. Schotten, A. Plume, G. Côté, and R. Karimi, "Scopus as a curated, high-quality bibliometric data source for academic research in quantitative science studies," *Quant. Sci. Stud.*, vol. 1, no. 1, pp. 377--386, 2020, [doi:10.1162/qss_a_00019](https://doi.org/10.1162/qss_a_00019)
+6. V. D. Blondel, J.-L. Guillaume, R. Lambiotte, and E. Lefebvre, "Fast unfolding of communities in large networks," *J. Stat. Mech.: Theory Exp.*, art. P10008, 2008, [doi:10.1088/1742-5468/2008/10/P10008](https://doi.org/10.1088/1742-5468/2008/10/P10008)
+7. M. Bobula, "Generative artificial intelligence (AI) in higher education: A comprehensive review of challenges, opportunities, and implications," *J. Learn. Dev. High. Educ.*, 2024.
+8. A. Bozkurt, "Unleashing the potential of generative AI, conversational agents and chatbots in educational praxis: A systematic review and bibliometric analysis of GenAI in education," *Open Praxis*, vol. 15, no. 4, pp. 261--270, 2023, [doi:10.55982/openpraxis.15.4.609](https://doi.org/10.55982/openpraxis.15.4.609)
+9. S. C. Bradford, "Sources of information on specific subjects," *Engineering*, vol. 137, pp. 85--86, 1934.
+10. M. Callon, J.-P. Courtial, and F. Laville, "Co-word analysis as a tool for describing the network of interactions between basic and technological research: The case of polymer chemistry," *Scientometrics*, vol. 22, no. 1, pp. 155--205, 1991, [doi:10.1007/BF02019280](https://doi.org/10.1007/BF02019280)
+11. M. J. Cobo, A. G. López-Herrera, E. Herrera-Viedma, and F. Herrera, "An approach for detecting, quantifying, and visualizing the evolution of a research field: A practical application to the Fuzzy Sets Theory field," *J. Informetrics*, vol. 5, no. 1, pp. 146--166, 2011, [doi:10.1016/j.joi.2010.10.002](https://doi.org/10.1016/j.joi.2010.10.002)
+12. D. R. E. Cotton, P. A. Cotton, and J. R. Shipway, "Chatting and cheating: Ensuring academic integrity in the era of ChatGPT," *Innov. Educ. Teach. Int.*, vol. 61, no. 2, pp. 228--239, 2024, [doi:10.1080/14703297.2023.2190148](https://doi.org/10.1080/14703297.2023.2190148)
+13. N. Donthu, S. Kumar, D. Mukherjee, N. Pandey, and W. M. Lim, "How to conduct a bibliometric analysis: An overview and guidelines," *J. Bus. Res.*, vol. 133, pp. 285--296, 2021, [doi:10.1016/j.jbusres.2021.04.070](https://doi.org/10.1016/j.jbusres.2021.04.070)
+14. L. Egghe, "Theory and practise of the g-index," *Scientometrics*, vol. 69, no. 1, pp. 131--152, 2006, [doi:10.1007/s11192-006-0144-7](https://doi.org/10.1007/s11192-006-0144-7)
+15. M. Farrokhnia, S. K. Banihashem, O. Noroozi, and A. Wals, "A SWOT analysis of ChatGPT: Implications for educational practice and research," *Innov. Educ. Teach. Int.*, vol. 61, no. 3, pp. 460--474, 2024, [doi:10.1080/14703297.2023.2195846](https://doi.org/10.1080/14703297.2023.2195846)
+16. A. A. Hagberg, D. A. Schult, and P. J. Swart, "Exploring network structure, dynamics, and function using NetworkX," in *Proc. 7th Python in Science Conf. (SciPy)*, 2008, pp. 11--15.
+17. J. E. Hirsch, "An index to quantify an individual's scientific research output," *Proc. Natl. Acad. Sci. USA*, vol. 102, no. 46, pp. 16569--16572, 2005, [doi:10.1073/pnas.0507655102](https://doi.org/10.1073/pnas.0507655102)
+18. J. D. Hunter, "Matplotlib: A 2D graphics environment," *Comput. Sci. Eng.*, vol. 9, no. 3, pp. 90--95, 2007, [doi:10.1109/MCSE.2007.55](https://doi.org/10.1109/MCSE.2007.55)
+19. M. Ivanova, G. Grosseck, and C. Holotescu, "Unveiling insights: A bibliometric analysis of artificial intelligence in teaching," *Informatics*, vol. 11, no. 1, art. 10, 2024, [doi:10.3390/informatics11010010](https://doi.org/10.3390/informatics11010010)
+20. A. J. Lotka, "The frequency distribution of scientific productivity," *J. Wash. Acad. Sci.*, vol. 16, no. 12, pp. 317--323, 1926.
+21. C. McGrath, A. Farazouli, et al., "Generative AI chatbots in higher education: A review of an emerging research area," *Higher Education*, 2024.
+22. W. McKinney, "Data structures for statistical computing in Python," in *Proc. 9th Python in Science Conf. (SciPy)*, 2010, pp. 56--61.
+23. S. Milano, J. A. McGrane, et al., "Large language models challenge the future of higher education," *Nature Mach. Intell.*, 2023.
+24. S.-L. Ng and C.-C. Ho, "Generative AI in education: Mapping the research landscape through bibliometric analysis," *Information*, vol. 16, no. 8, art. 657, 2025, [doi:10.3390/info16080657](https://doi.org/10.3390/info16080657)
+25. M. J. Page et al., "The PRISMA 2020 statement: An updated guideline for reporting systematic reviews," *BMJ*, vol. 372, art. n71, 2021, [doi:10.1136/bmj.n71](https://doi.org/10.1136/bmj.n71)
+26. M. Perkins, "Academic integrity considerations of AI large language models in the post-pandemic era: ChatGPT and beyond," *J. Univ. Teach. Learn. Pract.*, vol. 20, no. 2, art. 7, 2023, [doi:10.53761/1.20.02.07](https://doi.org/10.53761/1.20.02.07)
+27. J. Rudolph, S. Tan, and S. Tan, "ChatGPT: Bullshit spewer or the end of traditional assessments in higher education?" *J. Appl. Learn. Teach.*, vol. 6, no. 1, pp. 342--363, 2023, [doi:10.37074/jalt.2023.6.1.9](https://doi.org/10.37074/jalt.2023.6.1.9)
+28. A. Strzelecki, "To use or not to use ChatGPT in higher education? A study of students' acceptance and use of technology," *Interact. Learn. Environ.*, vol. 32, no. 9, pp. 5142--5155, 2024, [doi:10.1080/10494820.2023.2209881](https://doi.org/10.1080/10494820.2023.2209881)
+29. M. Sullivan, A. Kelly, and P. McLaughlan, "ChatGPT in higher education: Considerations for academic integrity and student learning," *J. Appl. Learn. Teach.*, vol. 6, no. 1, pp. 31--40, 2023, [doi:10.37074/jalt.2023.6.1.17](https://doi.org/10.37074/jalt.2023.6.1.17)

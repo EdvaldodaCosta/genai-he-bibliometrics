@@ -2,7 +2,7 @@
 
 Scripts, documentation and a Quarto website for a bibliometric study of **generative AI and large language models in higher education** (Scopus, 1,498 documents, 2023-2025).
 
-* **Website:** `https://YOUR-USER.github.io/genai-he-bibliometrics/` (after publishing, see below)
+* **Website:** `https://EdvaldodaCosta.github.io/genai-he-bibliometrics/` (after publishing, see below)
 * **Question:** which sources, authors and topics matter in this literature?
 
 ## Quick start
@@ -29,9 +29,17 @@ results/             figures/ and tables/ (generated)
 
 ## Publishing the site on GitHub Pages
 
-1. Create the repository on GitHub and push (replace `YOUR-USER` in `_quarto.yml` and here).
+1. Create the empty repository `genai-he-bibliometrics` on GitHub and push.
 2. Run `quarto publish gh-pages` once (or render to `docs/`, commit it and set *Pages* to *main / docs*).
 3. Optional: `.github/workflows/publish.yml` republishes on every push.
+
+## Environments
+
+venv (`requirements.txt`), conda (`environment.yml`) and pyenv (`.python-version`) are defined; see `documentation/00_environment.md` for the commands and the test record. On Windows use `run_all.bat`.
+
+## References
+
+The methods and sources are cited in `references.qmd` (published on the website).
 
 ## Notes
 

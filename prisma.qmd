@@ -7,7 +7,7 @@ import sys; sys.path.insert(0, "scripts")
 from site_helpers import show, D
 ```
 
-This is a bibliometric mapping, not a systematic review, so PRISMA 2020 is used as an adapted reporting aid.
+This is a bibliometric mapping, not a systematic review, so PRISMA 2020 (Page et al., 2021) is used as an adapted reporting aid. See [References](references.qmd).
 
 ![Flow of records. The selection is lexical; no title or abstract was screened by hand.](results/figures/prisma_flow.png){#fig-prisma width=75%}
 

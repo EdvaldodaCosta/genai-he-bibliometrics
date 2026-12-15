@@ -9,7 +9,7 @@ from site_helpers import show
 
 ## Search
 
-Database: **Scopus**, searched on **11 November 2026**. Three concepts, `OR` inside a concept and `AND` between concepts (broader terms from the ACM CCS; generative AI has no CCS entry, so concept A uses free terms).
+Database: **Scopus** (a curated source widely used in quantitative science studies; Baas et al., 2020), searched on **11 November 2026**. Three concepts, `OR` inside a concept and `AND` between concepts (broader terms from the ACM CCS, ACM 2012; generative AI has no CCS entry, so concept A uses free terms).
 
 | Concept | Terms |
 |---|---|
@@ -35,7 +35,7 @@ AND (DOCTYPE(ar) OR DOCTYPE(cp) OR DOCTYPE(ch)) AND LANGUAGE(english)
 
 ## Indicators
 
-Metrics follow the definitions of bibliometrix and are computed in Python: publications, citations, h/g/i-indexes, collaboration index and coefficient; Bradford and Lotka laws; single-country and multi-country publications; keyword frequency and trend; co-word network, thematic map and thematic evolution.
+Metrics follow the definitions of bibliometrix (Aria and Cuccurullo, 2017) and the guidelines for bibliometric analysis (Donthu et al., 2021), and are computed in Python (pandas, networkx, matplotlib): publications, citations, h-index (Hirsch, 2005), g-index (Egghe, 2006), collaboration index and coefficient (Ajiferuke et al., 1988); Bradford's (1934) and Lotka's (1926) laws; single-country and multi-country publications; keyword frequency and trend; co-word network (Callon et al., 1991), thematic map and thematic evolution (Cobo et al., 2011), with Louvain communities (Blondel et al., 2008). Full references: [References](references.qmd).
 
 ```{python}
 #| output: asis
